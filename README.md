@@ -4,7 +4,7 @@ Official MCU firmware field updates and integration documentation for the Rupert
 
 ## Quick Links
 
-* **[Download Latest Firmware Release](https://github.com)**
+* **[Download Latest Firmware Release]([https://github.com](https://github.com/rupertnevedesigns/rmp-d8-releases/releases))**
 * **[Firmware Field Update Guide](docs/FIELD_UPDATE_GUIDE.md)**
 * **[OSC Protocol Specification](docs/OSC_PROTOCOL.md)**
 
