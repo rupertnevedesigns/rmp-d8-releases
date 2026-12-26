@@ -4,7 +4,7 @@ Official MCU firmware field updates and integration documentation for the Rupert
 
 ## Quick Links
 
-* **[Download Latest Firmware Release]([https://github.com/rupertnevedesigns/rmp-d8-releases/releases])**
+* **[Download Latest Firmware Release](https://github.com/rupertnevedesigns/rmp-d8-releases/releases)**
 * **[Firmware Field Update Guide](docs/FIELD_UPDATE_GUIDE.md)**
 * **[OSC Protocol Specification](docs/OSC_PROTOCOL.md)**
 
@@ -12,7 +12,7 @@ Official MCU firmware field updates and integration documentation for the Rupert
 
 ## Quick Field Update Overview
 
-1. Download the latest `rmp-d8-mcu-vX.XX.XX-field-update.zip` from the [Releases page]([https://github.com](https://github.com/rupertnevedesigns/rmp-d8-releases/releases)).
+1. Download the latest `rmp-d8-mcu-vX.XX.XX-field-update.zip` from the [Releases page](https://github.com/rupertnevedesigns/rmp-d8-releases/releases).
 2. Unzip the archive and copy **`image.hex`** directly to the **top-level (root) folder** of an **8 GB or smaller** USB flash drive formatted to **FAT32**.
 3. With the RMP-D8 powered **off**, insert the USB flash drive.
 4. Press and hold **Channel 1** and **Channel 8** buttons while powering on the unit, then release when you see them **flash**.
