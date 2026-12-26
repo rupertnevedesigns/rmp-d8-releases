@@ -20,3 +20,17 @@ Official MCU firmware field updates and integration documentation for the Rupert
 5. Wait for the update to finish automatically before powering off or removing the USB drive.
 
 For full details and troubleshooting, see the [Firmware Field Update Guide](docs/FIELD_UPDATE_GUIDE.md).
+
+## Test it out!
+
+Download our ready-to-use **[TouchOSC Control Template (`RMP_D8_OSC.tosc`)](https://github.com)** from the [Latest Release](https://github.com) to test and control your RMP-D8 over OSC.
+
+This 8-channel control surface provides real-time adjustment of preamp gain (`0 dB` to `+60 dB` in `1 dB` steps), `+48V` phantom power, polarity (`POL`), `HPF`, `PAD`, and `LINE` mode, along with connection (`LINK`) and heartbeat (`HB`) status indicators and a global `RESET` button.
+
+### Quick Setup
+1. Open **`RMP_D8_OSC.tosc`** in [TouchOSC](https://hexler.net) (macOS, Windows, iOS, or Android).
+2. Open **Connections → OSC** and enable **Connection 1**:
+   * **Host:** IP address of your RMP-D8
+   * **Send Port:** `8000` *(Device RX — user-configurable)*
+   * **Receive Port:** `8001` *(Client RX — `+1` offset)*
+3. Tap **CONNECT** (`LINK` stays solid when connected; `HB` blinks on each heartbeat).
