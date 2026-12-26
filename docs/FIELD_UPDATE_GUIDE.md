@@ -7,7 +7,7 @@ This guide explains how to update the MCU firmware on a Rupert Neve Designs RMP-
 ## Requirements
 
 * **USB Flash Drive:** 8 GB or smaller, formatted to **FAT32**.
-* **Update Package:** The latest `rmp-d8-mcu-vX.XX.XX-field-update.zip` archive from the [RMP-D8 Releases page](https://github.com).
+* **Update Package:** The latest `rmp-d8-mcu-vX.XX.XX-field-update.zip` archive from the [RMP-D8 Releases page](https://github.com/rupertnevedesigns/rmp-d8-releases/releases).
 
 ---
 
