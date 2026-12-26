@@ -45,7 +45,7 @@ Channel endpoints follow the address pattern:
 /ch/<#>/<parameter>
 ```
 
-* **`<#>`:** Channel index (`1` through `8`, or zero-padded `01` through `08` depending on client configuration; canonical device responses use `1`–`8`).
+* **`<#>`:** Channel index (`1` through `8`, or zero-padded `01` through `08` depending on client configuration; standard device responses use `1`–`8`).
 * **Toggle States:** All boolean/toggle parameters use 32-bit integer (`i`) values where **`1` = ON** and **`0` = OFF**.
 
 | Address Pattern | Type Tag | Valid Values | Description |
