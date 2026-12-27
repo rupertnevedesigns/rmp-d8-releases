@@ -23,14 +23,12 @@ For full details and troubleshooting, see the [Firmware Field Update Guide](docs
 
 ## Test it out!
 
-Download our ready-to-use **[TouchOSC Control Template (`RMP_D8_OSC.tosc`)](https://github.com)** from the [Latest Release](https://github.com) to test and control your RMP-D8 over OSC.
-
-This 8-channel control surface provides real-time adjustment of preamp gain (`0 dB` to `+60 dB` in `1 dB` steps), `+48V` phantom power, polarity (`POL`), `HPF`, `PAD`, and `LINE` mode, along with connection (`LINK`) and heartbeat (`HB`) status indicators and a global `RESET` button.
+Grab **[`RMP_D8_OSC.tosc`](https://github.com/rupertnevedesigns/rmp-d8-releases/releases/latest/download/RMP_D8_OSC.tosc)** from the [Latest Release](https://github.com/rupertnevedesigns/rmp-d8-releases/releases/latest) to control the RMP-D8 over OSC.
 
 ### Quick Setup
-1. Open **`RMP_D8_OSC.tosc`** in [TouchOSC](https://hexler.net) (macOS, Windows, iOS, or Android).
-2. Open **Connections → OSC** and enable **Connection 1**:
-   * **Host:** IP address of your RMP-D8
-   * **Send Port:** `8000` *(Device RX — user-configurable)*
+1. Open **`RMP_D8_OSC.tosc`** in [TouchOSC](https://hexler.net).
+2. Go to **Connections → OSC** and enable **Connection 1**:
+   * **Host:** Your RMP-D8's IP address
+   * **Send Port:** `8000` *(Device RX)*
    * **Receive Port:** `8001` *(Client RX — `+1` offset)*
-3. Tap **CONNECT** (`LINK` stays solid when connected; `HB` blinks on each heartbeat).
+3. Tap **CONNECT** (`LINK` stays lit while connected; `HB` blinks with each heartbeat).
