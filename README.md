@@ -31,4 +31,4 @@ Grab **[`RMP_D8_OSC.tosc`](https://github.com/rupertnevedesigns/rmp-d8-releases/
    * **Host:** Your RMP-D8's IP address
    * **Send Port:** `8000` *(Device RX)*
    * **Receive Port:** `8001` *(Client RX — `+1` offset)*
-3. Tap **CONNECT**
+3. Tap **PLAY** and **CONNECT**.
