@@ -23,11 +23,16 @@ This guide explains how to update the MCU firmware on a Rupert Neve Designs RMP-
 
 ## 2. Run the Firmware Update
 
-1. Ensure the RMP-D8 is **powered off**.
-2. Insert the prepared FAT32 USB flash drive into the RMP-D8 USB port.
-3. Press and hold **Channel 1** and **Channel 8** buttons while powering on the unit.
-4. Release both buttons as soon as you see them **flash**.
-5. The RMP-D8 will automatically detect `image.hex` in the root folder of the flash drive and begin updating. **Do not power off or remove the USB drive** until the update finishes.
+1. **Power ON** the RMP-D8 and press the **CONFIG** button once to take note of the current firmware (FW) version on the **SYSTEM** screen.
+2. After confirming the current FW version, ensure that the RMP-D8 is **powered off**.
+3. Insert the prepared FAT32 USB flash drive into the **FIRMWARE UPDATE** USB port.
+4. Press and hold the **Channel 1** and **Channel 8** select buttons while powering on the unit.
+5. Release both buttons as soon as you see the button LEDs **flash**.
+6. The RMP-D8 will automatically detect `image.hex` in the root folder of the flash drive and begin updating. 
+7. The LEDs will stop flashing once the new application code has finished loading. The RMP-D8 will subsequently boot up in standard operating mode.
+   > **Important:** Do not power off or remove the USB drive until the update finishes.
+8. Press the **CONFIG** button once to verify that the new firmware version has been successfully updated.
+8. **Power OFF** the RMP-D8 and remove the USB Flash Drive from the **FIRMWARE UPDATE** USB port.
 
 ---
 
